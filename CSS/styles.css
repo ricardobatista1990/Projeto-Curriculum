@@ -1,0 +1,141 @@
+/* Ficheiro: styles.css - Cores Business & Benefits com maior impacto visual */
+
+/* Paleta: Dark Blue: #002A50 | Accent Cyan: #00C7E2 */
+
+/* Estilos de corpo e layout geral - Card Hero */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte mais moderna */
+    line-height: 1.6;
+    margin: 40px auto;
+    max-width: 900px;
+    color: #333;
+    
+    /* ESTILO HERO CARD/SHADOWS */
+    background-color: white;
+    padding: 40px;
+    border-radius: 1rem;
+    box-shadow: 0 0 60px rgba(0, 42, 80, 0.15); /* Sombra mais escura */
+    border: 3px solid #00C7E2; /* Borda forte com a cor de destaque (Cyan) */
+}
+
+/* Estilos para secções e cabeçalho */
+header, section {
+    margin-bottom: 30px;
+    padding: 0;
+    /* Separador com a cor escura */
+    border-bottom: 1px solid #002A50; 
+}
+
+/* Estilos específicos do cabeçalho */
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #002A50; /* Borda forte em Azul Escuro */
+}
+
+/* Estilos de títulos */
+h1 {
+    margin-bottom: 5px;
+    color: #002A50; /* Título principal em Azul Escuro */
+    font-size: 2.5em; /* Aumenta o tamanho */
+    font-weight: 900; /* Extra Bold */
+    text-transform: uppercase;
+}
+
+h2 {
+    color: #002A50; /* Títulos de secção em Azul Escuro */
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 2px solid #00C7E2; /* Destaque forte com a cor Ciano */
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Estilos de informação profissional */
+.job-title {
+    font-weight: bold;
+    color: #002A50; /* Destaque o cargo com a cor escura */
+}
+
+.company {
+    font-style: italic;
+    color: #666;
+}
+
+.period {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Estilos para itens de lista e experiência */
+.education-item, .experience-item, .training-item {
+    margin-bottom: 15px;
+    /* Linha de destaque à esquerda para a experiência */
+    border-left: 3px solid #00C7E2;
+    padding-left: 10px;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul.tasks, ul.skills {
+    list-style: disc; 
+    margin-left: 20px;
+    color: #333;
+}
+ul.tasks li, ul.skills li {
+    padding-left: 5px;
+}
+
+/* Estilos para informações de contacto */
+.contact-info p {
+    margin: 2px 0;
+}
+
+/* Corrigir classe skills usada indevidamente no bloco 'Formações' */
+#formacoes .skills {
+    margin: 0;
+    list-style: none;
+    padding-left: 0;
+    font-size: 1em;
+    color: #333;
+}
+
+/* Estilos para a secção de simulação (Cores do Business & Benefits) */
+#simulacao-occ {
+    padding: 20px;
+    border: 2px solid #002A50; 
+    border-radius: 5px;
+    background-color: #e0f7fa; /* Fundo ciano claro */
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+#simulacao-occ input[type="text"] {
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #002A50; 
+    border-radius: 3px;
+    width: 200px;
+}
+#simulacao-occ button {
+    padding: 10px 15px;
+    background-color: #00C7E2; /* Botão Ciano */
+    color: #002A50; /* Texto do botão Azul Escuro */
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+#simulacao-occ button:hover {
+    background-color: #0099ad; /* Tonalidade mais escura no hover */
+}
+#resultado-consulta {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 40px;
+}
